@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "name": "Chicken Burger",
+        "category": "Burgers",
+        "price": 6.5,
+        "available": true
+    },
+    {
+        "id": 2,
+        "name": "Beef Burger",
+        "category": "Burgers",
+        "price": 7.5,
+        "available": true
+    },
+    {
+        "id": 3,
+        "name": "Margherita Pizza",
+        "category": "Pizza",
+        "price": 8.0,
+        "available": true
+    },
+    {
+        "id": 4,
+        "name": "Caesar Salad",
+        "category": "Salads",
+        "price": 5.0,
+        "available": false
+    }
+]
